@@ -203,12 +203,30 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
  .mbar-info>span:first-child{font-size:13px}
  .mbar a{padding:9px 12px}
 }
+
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand-escudo{flex:none;width:30px;height:38px;object-fit:contain}
+.creador-hero{margin:22px 0 -6px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:#fff7ea}
+.creador-hero a{color:#ffe1b0;font-weight:600;text-underline-offset:3px}
+.footer-id{display:flex;align-items:center;gap:16px}
+.footer-id img{flex:none;width:58px;height:74px;object-fit:contain}
+footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:23px;margin:0 0 5px;color:#fff7ea}
+.footer-id .creador a{color:var(--gold);text-underline-offset:3px}
+@media (max-width:900px){
+ .nav .wrap{gap:10px}
+ .brand{font-size:23px;gap:7px}
+ .brand-escudo{width:27px;height:34px}
+}
+@media (max-width:360px){
+ .brand{font-size:19px;gap:5px}
+ .navbtn{padding:9px 10px}
+}
 </style>
 </head>
 <body>
 <div class="top"><div class="wrap"><span>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</span><span>Abonos 2027-1</span></div></div>
 <header class="nav"><div class="wrap">
-  <div class="brand">Manada <em>Unida</em></div>
+  <div class="brand"><img class="brand-escudo" src="img/escudo-santa-fe.svg" width="30" height="38" alt="Escudo de Independiente Santa Fe"><span class="brand-nombre">Manada <em>Unida</em></span></div>
   <nav class="links"><a href="#contador-zonas">Abonos</a><a href="#como">Cómo abonarse</a><a href="#fichajes">Fichajes</a><a href="#tribuna">Fotos</a><a href="#videos">Videos</a><a href="#historia">Historia</a></nav>
   <a class="navbtn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
 </div></header>
@@ -222,6 +240,7 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
       <a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
       <a class="btn ghost" href="#contador-zonas">Ver localidades y precios</a>
     </div>
+    <p class="creador-hero">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p>
     <aside class="score" id="contador" data-ultima-actualizacion="2026-12-30T17:32:00-05:00">
       <small>Meta de la hinchada: 25.000 abonados</small>
       <strong>7.459</strong>
@@ -405,7 +424,7 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
 </div></section>
 
 <section class="credits" id="creditos"><div class="wrap">
-  <h2>Créditos de las fotos</h2>
+  <h2>Créditos de las fotos y del escudo</h2>
   <ol>
     <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Fe_vs._Internacional._Copa_Libertadores_2015_(5).jpg">Santa Fe vs. Internacional. Copa Libertadores 2015 (5)</a>. Darwinjvega. CC BY-SA 4.0. Hinchada de la tribuna oriental, El Campín.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Fe_vs_Once_Caldas_-_Semifinales_Torneo_Finalizaci%C3%B3n_2011.jpg">Santa Fe vs Once Caldas, semifinales 2011</a>. Jairosilvacisf. CC BY-SA 3.0. Tribuna llena en El Campín.</li>
@@ -415,10 +434,11 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
     <li><a href="https://commons.wikimedia.org/wiki/File:LA_GUARDIA_ALBI_ROJA_SUR.jpg">LA GUARDIA ALBI ROJA SUR</a>. Santiagoito. CC BY-SA 4.0. Tifo de la Guardia Albi-Roja.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Hichadasantafe.jpg">Hichadasantafe</a>. Pipe26. Dominio público. Hinchada con bengala.</li>
   </ol>
+<p class="note">Escudo: marca de Independiente Santa Fe, usado por hinchas sin fines comerciales. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Independiente_Santa_Fe_logo.svg">Wikimedia Commons</a>. Dominio público por ser un logo sencillo (PD-textlogo); la marca sigue siendo del club.</p>
   <p class="note">Los videos son de YouTube y se reproducen en el canal de cada medio: Win Sports, Gol Caracol y CityTv. Las miniaturas son las publicadas por YouTube.</p>
 </div></section>
 
-<footer><div class="wrap"><p>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</p><a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" style="font-size:20px;box-shadow:5px 5px 0 #b5122b">Abonarme</a></div><div class="wrap footer-aviso"><div><p class="aviso-titulo">Antes de abonarte</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></div></footer>
+<footer><div class="wrap"><div class="footer-id"><img src="img/escudo-santa-fe.svg" width="58" height="74" alt="Escudo de Independiente Santa Fe" loading="lazy"><div><p class="creador">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p><p>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</p></div></div><a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" style="font-size:20px;box-shadow:5px 5px 0 #b5122b">Abonarme</a></div><div class="wrap footer-aviso"><div><p class="aviso-titulo">Antes de abonarte</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></div></footer>
 <div class="mbar"><div class="mbar-info"><span>7.459 de 25.000 abonados</span><span class="mbar-cuenta">Próxima actualización en <b data-cuenta>00:00:00</b></span></div><a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
 <script src="js/app.js"></script>
 </body>
