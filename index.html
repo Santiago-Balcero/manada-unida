@@ -189,6 +189,20 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
  .aviso-seguro .aviso-texto{font-size:16px}
  footer{padding-bottom:0}
 }
+
+.proxima{margin-top:16px;border-top:1px solid #5a3034;padding-top:14px}
+.proxima-titulo{font-family:"Familjen Grotesk",sans-serif;color:#ffe1b0;font-size:16px}
+.score .proxima-tiempo{font-family:"Familjen Grotesk",sans-serif;font-size:34px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.score .proxima-detalle{font-size:14px;line-height:1.4;color:#f6e7d4;font-weight:400;margin-top:2px}
+.score .ultima{margin-top:12px;font-size:14px;color:#fff}
+.mbar-info{display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.25}
+.mbar-cuenta{font-size:13px;font-weight:400;color:#ffe1b0;font-variant-numeric:tabular-nums}
+.mbar-cuenta b{font-weight:600}
+@media (max-width:360px){
+ .mbar{gap:8px;padding:10px}
+ .mbar-info>span:first-child{font-size:13px}
+ .mbar a{padding:9px 12px}
+}
 </style>
 </head>
 <body>
@@ -208,13 +222,20 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
       <a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
       <a class="btn ghost" href="#contador-zonas">Ver localidades y precios</a>
     </div>
-    <aside class="score" id="contador">
+    <aside class="score" id="contador" data-ultima-actualizacion="2026-12-30T16:46:00-05:00">
       <small>Meta de la hinchada: 25.000 abonados</small>
       <strong>7.441</strong>
       <p>abonados · 30% de la meta</p>
       <div class="goal"><i style="width:29.8%"></i></div>
       <p class="goal-legend"><span>Faltan 17.559</span><span>25.000</span></p>
-      <p style="margin-top:10px;font-size:14px;opacity:.85">Cifra oficial de <a href="https://x.com/SantaFe/status/2138300345063284986">@SantaFe en X</a>, 30 dic 2026, 10:45 a.m. La meta la fijó el presidente Eduardo Méndez.</p>
+      <div class="proxima">
+        <p class="proxima-titulo">Próxima actualización</p>
+        <p class="proxima-tiempo"><span data-cuenta>00:00:00</span></p>
+        <p class="proxima-detalle"><span data-cuando>Todos los días a las 8:00, 11:00, 14:00, 17:00, 20:00 y 23:00, hora de Bogotá.</span></p>
+        <p class="proxima-detalle">A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p>
+      </div>
+      <p class="ultima" id="ultima-actualizacion">Última actualización: 30 dic, 4:46 p. m.</p>
+      <p style="margin-top:6px;font-size:14px;opacity:.85">Conteo estimado de Manada Unida con base en TuBoleta y la cifra oficial del club. La meta la fijó el presidente Eduardo Méndez.</p>
     </aside>
   </div>
   <figure class="hero-photo">
@@ -398,7 +419,7 @@ footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
 </div></section>
 
 <footer><div class="wrap"><p>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</p><a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" style="font-size:20px;box-shadow:5px 5px 0 #b5122b">Abonarme</a></div><div class="wrap footer-aviso"><div><p class="aviso-titulo">Antes de abonarte</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></div></footer>
-<div class="mbar"><span>7.441 de 25.000 abonados</span><a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
+<div class="mbar"><div class="mbar-info"><span>7.441 de 25.000 abonados</span><span class="mbar-cuenta">Próxima actualización en <b data-cuenta>00:00:00</b></span></div><a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
 <script src="js/app.js"></script>
 </body>
 </html>
