@@ -62,3 +62,19 @@
   setInterval(tick,1000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden)tick();});
 })();
+
+/* Estadísticas privadas (GoatCounter, sin scripts de terceros) */
+(function(){
+  if (location.hostname.indexOf('github.io') === -1) return;
+  var base = 'https://manadaunida.goatcounter.com/count';
+  function enviar(params){
+    var q = Object.keys(params).map(function(k){return k+'='+encodeURIComponent(params[k]);}).join('&');
+    var img = new Image(); img.referrerPolicy = 'no-referrer-when-downgrade';
+    img.src = base + '?' + q + '&rnd=' + Math.random().toString(36).slice(2);
+  }
+  enviar({p: location.pathname, t: document.title, r: document.referrer || '', s: screen.width + ',' + screen.height + ',' + (window.devicePixelRatio || 1)});
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="santafe.checkout.tuboleta.com"]');
+    if (a) enviar({p: 'clic-abonarme', t: 'Clic en Abonarme', e: 'true'});
+  }, true);
+})();
