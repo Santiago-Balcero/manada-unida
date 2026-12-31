@@ -13,7 +13,7 @@ function conteo({ abonados, meta, actualizado }) {
   const falta = Math.max(0, meta - abonados);
   return `<p class="score-meta">Meta de la hinchada: ${miles(meta)} abonados</p>
 <p class="score-total">${miles(abonados)}</p>
-<p>abonados · ${Math.floor((abonados / meta) * 100)}% de la meta</p>
+<p>abonados · ${abonados < meta ? Math.min(99, Math.round((abonados / meta) * 100)) : 100}% de la meta</p>
 <div class="goal"><i style="width:${parte.toFixed(2)}%"></i></div>
 <p class="goal-legend"><span>${falta ? `Faltan ${miles(falta)}` : '¡Meta cumplida!'}</span><span>Actualizado: ${textoFechaHora(Date.parse(actualizado))}</span></p>`;
 }
