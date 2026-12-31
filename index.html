@@ -233,6 +233,13 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
  .brand{font-size:19px;gap:5px}
  .navbtn{padding:9px 10px}
 }
+.disp{margin:22px 0 26px}.disp-t{font-family:"Familjen Grotesk",sans-serif;font-size:26px;margin:0 0 4px}.disp-sub{color:var(--muted);font-size:15px;margin:0 0 14px}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.dtrib{background:var(--cream);border-radius:14px;padding:16px;border-top:6px solid var(--red)}
+.dtrib h3{font-family:"Familjen Grotesk",sans-serif;margin:0 0 10px;font-size:21px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}.dtrib h3 em{font-style:normal;font-size:13px;color:var(--muted);font-weight:500}
+.drow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:9px 0;border-bottom:1px solid #eadfcd;font-size:14px}.dn{font-weight:700;font-family:"Familjen Grotesk",sans-serif}.dn span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.dq{text-align:right;font-family:"Familjen Grotesk",sans-serif}.dq b{font-size:20px;color:var(--red-deep)}.dbar{grid-column:1/-1;height:8px;background:#e6d9c4;border-radius:5px;overflow:hidden}.dbar i{display:block;height:100%;background:var(--gold)}
+.pocas .dbar i,.agotado .dbar i{background:var(--red)}.dpct{grid-column:1/-1;font-size:11px;color:var(--muted)}.agotado .dq{color:var(--red);font-weight:700}
+@media (max-width:900px){.dgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -253,20 +260,20 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
       <a class="btn ghost" href="#contador-zonas">Ver localidades y precios</a>
     </div>
     <p class="creador-hero">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p>
-    <aside class="score" id="contador" data-ultima-actualizacion="2026-12-30T19:59:00-05:00">
+    <aside class="score" id="contador" data-ultima-actualizacion="2026-12-30T20:43:00-05:00">
       <small>Meta de la hinchada: 25.000 abonados</small>
-      <strong>7.587</strong>
+      <strong>7.623</strong>
       <p>abonados · 30% de la meta</p>
-      <div class="goal"><i style="width:30.35%"></i></div>
-      <p class="goal-legend"><span>Faltan 17.413</span><span>25.000</span></p>
+      <div class="goal"><i style="width:30.49%"></i></div>
+      <p class="goal-legend"><span>Faltan 17.377</span><span>25.000</span></p>
       <div class="proxima">
         <p class="proxima-titulo">Próxima actualización</p>
         <p class="proxima-tiempo"><span data-cuenta>00:00:00</span></p>
         <p class="proxima-detalle"><span data-cuando>Todos los días a las 8:00, 11:00, 14:00, 17:00, 20:00 y 23:00, hora de Bogotá.</span></p>
         <p class="proxima-detalle">A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p>
       </div>
-      <p class="ultima" id="ultima-actualizacion">Última actualización: 30 dic, 7:59 p. m.</p>
-      <p style="margin-top:6px;font-size:14px;opacity:.85"><strong>¿Cómo contamos?</strong> Partimos de la última cifra oficial de Santa Fe (7.441, hoy en la mañana) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Las renovaciones no aparecen ahí, así que el número real es mayor. Con cada cifra oficial, ajustamos. La meta la fijó el presidente Eduardo Méndez.</p>
+      <p class="ultima" id="ultima-actualizacion">Última actualización: 30 dic, 8:43 p. m.</p>
+      <p style="margin-top:6px;font-size:14px;opacity:.85"><span style="font-weight:700">¿Cómo contamos?</span> Partimos de la última cifra oficial de Santa Fe (7.441, hoy en la mañana) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Las renovaciones no aparecen ahí, así que el número real es mayor. Con cada cifra oficial, ajustamos. La meta la fijó el presidente Eduardo Méndez.</p>
     </aside>
   </div>
   <figure class="hero-photo">
@@ -279,6 +286,7 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
   <h2>Elige tu <em>localidad</em></h2>
   <p class="sub">Precios para abonados nuevos en TuBoleta. Los precios especiales de la Etapa I van hasta el 31 de diciembre.</p>
   <aside class="aviso-seguro" id="aviso-seguridad" aria-label="Antes de abonarte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg><div><p class="aviso-titulo">Nos cuidamos entre hinchas</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></aside>
+  <!--DISP-START--><div class="disp" id="donde"><h3 class="disp-t">¿Dónde queda puesto?</h3><p class="disp-sub">Sillas libres para abonos nuevos por tribuna · Disponibilidad a las 8:43 p. m. · Sin tribuna Norte (no está habilitada)</p><div class="dgrid"><div class="dtrib"><h3>Occidental<em>4.870 sillas libres</em></h3><div class="drow"><div class="dn">General Norte<span>$929.000</span></div><div class="dq">Quedan <b>2.787</b></div><div class="dbar"><i style="width:10%"></i></div><div class="dpct">10% lleno</div></div><div class="drow"><div class="dn">General Sur<span>$929.000</span></div><div class="dq">Quedan <b>1.799</b></div><div class="dbar"><i style="width:46%"></i></div><div class="dpct">46% lleno</div></div><div class="drow pocas"><div class="dn">Platea Alta<span>$1.362.000</span></div><div class="dq">Quedan <b>48</b></div><div class="dbar"><i style="width:94%"></i></div><div class="dpct">94% lleno</div></div><div class="drow"><div class="dn">Platea Baja<span>$1.362.000</span></div><div class="dq">Quedan <b>194</b></div><div class="dbar"><i style="width:84%"></i></div><div class="dpct">84% lleno</div></div><div class="drow pocas"><div class="dn">Pref Norte<span>$1.362.000</span></div><div class="dq">Quedan <b>42</b></div><div class="dbar"><i style="width:93%"></i></div><div class="dpct">93% lleno</div></div><div class="drow agotado"><div class="dn">Pref Sur<span>$1.362.000</span></div><div class="dq">Agotado</div><div class="dbar"><i style="width:100%"></i></div><div class="dpct">100% lleno</div></div></div><div class="dtrib"><h3>Oriental<em>11.706 sillas libres</em></h3><div class="drow"><div class="dn">General Norte<span>$586.000</span></div><div class="dq">Quedan <b>5.787</b></div><div class="dbar"><i style="width:14%"></i></div><div class="dpct">14% lleno</div></div><div class="drow"><div class="dn">General Sur<span>$586.000</span></div><div class="dq">Quedan <b>2.401</b></div><div class="dbar"><i style="width:63%"></i></div><div class="dpct">63% lleno</div></div><div class="drow agotado"><div class="dn">Pref Central<span>$775.000</span></div><div class="dq">Agotado</div><div class="dbar"><i style="width:100%"></i></div><div class="dpct">100% lleno</div></div><div class="drow"><div class="dn">Pref Norte<span>$775.000</span></div><div class="dq">Quedan <b>1.401</b></div><div class="dbar"><i style="width:18%"></i></div><div class="dpct">18% lleno</div></div><div class="drow"><div class="dn">Pref Sur<span>$775.000</span></div><div class="dq">Quedan <b>1.211</b></div><div class="dbar"><i style="width:37%"></i></div><div class="dpct">37% lleno</div></div><div class="drow"><div class="dn">Platea<span>$775.000</span></div><div class="dq">Quedan <b>906</b></div><div class="dbar"><i style="width:39%"></i></div><div class="dpct">39% lleno</div></div></div><div class="dtrib"><h3>Sur<em>1.122 sillas libres</em></h3><div class="drow"><div class="dn">Sur Alta<span>$550.000</span></div><div class="dq">Quedan <b>1.122</b></div><div class="dbar"><i style="width:69%"></i></div><div class="dpct">69% lleno</div></div></div></div></div><!--DISP-END-->
   <div class="filters" role="group" aria-label="Filtrar localidades">
     <button class="chip on" data-f="all">Todas</button><button class="chip" data-f="oriental">Oriental</button><button class="chip" data-f="occidental">Occidental</button><button class="chip" data-f="sur">Sur</button>
     <span class="sep"></span><button class="chip" data-sort="price">Más económicas primero</button>
@@ -297,7 +305,7 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
     <article data-side="occidental" class="zone agotado" data-price="1362000"><span class="tag out">Agotado</span><h3 class="zname">Occ Pref Sur</h3><p class="price">$1.362.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Ver mapa</a></article>
     <article data-side="oriental" class="zone agotado" data-price="775000"><span class="tag out">Agotado</span><h3 class="zname">Ori Pref Central</h3><p class="price">$775.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Ver mapa</a></article>
   </div>
-  <p class="note">Disponibilidad según el mapa de TuBoleta, revisado el 30 dic 2026 a las 4:46 p.m.</p>
+  <p class="note">Disponibilidad según el mapa de TuBoleta, revisado el 30 dic 2026 a las 8:43 p.m.</p>
 </div></section>
 
 <section id="como"><div class="wrap">
@@ -453,7 +461,7 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
 </div></section>
 
 <footer><div class="wrap"><div class="footer-id"><img src="img/escudo-santa-fe.svg" width="58" height="74" alt="Escudo de Independiente Santa Fe" loading="lazy"><div><p class="creador">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p><p class="creador-sec">Desarrollo secundario: <a href="https://x.com/InfoCardenal10" target="_blank" rel="noopener noreferrer">@InfoCardenal10</a></p><p>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</p></div></div><a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" style="font-size:20px;box-shadow:5px 5px 0 #b5122b">Abonarme</a></div><div class="wrap footer-aviso"><div><p class="aviso-titulo">Antes de abonarte</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></div></footer>
-<div class="mbar"><div class="mbar-info"><span>7.587 de 25.000 abonados</span><span class="mbar-cuenta">Próxima actualización en <b data-cuenta>00:00:00</b></span></div><a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
+<div class="mbar"><div class="mbar-info"><span>7.623 de 25.000 abonados</span><span class="mbar-cuenta">Próxima actualización en <b data-cuenta>00:00:00</b></span></div><a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
 <script src="js/app.js"></script>
 </body>
 </html>
