@@ -8,10 +8,10 @@ const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ESCAPES[c]);
 export const miles = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
 const pesos = (n) => `$${miles(n)}`;
 
-function conteo({ abonados, meta, actualizado }) {
+function conteo({ abonados, aproximado, meta, actualizado }) {
   const parte = Math.min(100, (abonados / meta) * 100);
   const falta = Math.max(0, meta - abonados);
-  return `<p class="score-meta">Meta de la hinchada: ${miles(meta)} abonados</p>
+  return `<p class="score-meta">Meta de la hinchada: ${miles(meta)} abonados</p>${aproximado ? '\n<p class="score-aprox">Aproximadamente</p>' : ''}
 <p class="score-total">${miles(abonados)}</p>
 <p>abonados · ${abonados < meta ? Math.min(99, Math.round((abonados / meta) * 100)) : 100}% de la meta</p>
 <div class="goal"><i style="width:${parte.toFixed(2)}%"></i></div>
@@ -28,11 +28,11 @@ function oferta({ etapa, localidades }, ahora) {
 <span>Precios de ${esc(etapa.nombre)} hasta el ${textoDia(etapa.ultimoDia)}</span>`;
 }
 
-function barra({ abonados, meta, etapa }, ahora) {
+function barra({ abonados, aproximado, meta, etapa }, ahora) {
   const nota = etapaVencida(etapa.ultimoDia, ahora)
     ? 'Compra solo en TuBoleta'
     : `${esc(etapa.nombre)}: hasta el ${textoDia(etapa.ultimoDia)}`;
-  return `<span>${miles(abonados)} de ${miles(meta)} abonados</span><small>${nota}</small>`;
+  return `<span>${aproximado ? 'Aprox. ' : ''}${miles(abonados)} de ${miles(meta)} abonados</span><small>${nota}</small>`;
 }
 
 function precios({ etapa }, ahora) {
@@ -43,7 +43,7 @@ function precios({ etapa }, ahora) {
 
 function explicacion({ oficial, turnos }) {
   const horas = turnos.map((h) => `${h}:00`);
-  return `<p>Partimos de la última cifra oficial de Santa Fe (${miles(oficial.abonados)}, del ${textoDia(oficial.fecha)}) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Las renovaciones no aparecen ahí, así que el número real es mayor. Con cada cifra oficial, ajustamos. La meta la fijó el presidente Eduardo Méndez.</p>
+  return `<p>Partimos de la última cifra oficial de Santa Fe (${miles(oficial.abonados)}, del ${textoDia(oficial.fecha)}) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Para las horas en que no pudimos revisar el mapa, sumamos un estimado según el ritmo de ventas. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual. La meta la fijó el presidente Eduardo Méndez.</p>
 <p>Contamos todos los días a las ${horas.slice(0, -1).join(', ')} y ${horas.at(-1)}, hora de Bogotá. A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p>`;
 }
 

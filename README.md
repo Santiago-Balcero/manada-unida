@@ -14,6 +14,7 @@ Las páginas abiertas piden `datos.json` cada dos minutos y muestran la cifra nu
 | --- | --- |
 | `actualizado` | Hora del conteo, en Bogotá: `2026-12-30T20:43:00-05:00` |
 | `abonados`, `meta` | Enteros sin puntos. El faltante y el porcentaje se calculan solos |
+| `aproximado` | `true` muestra «Aproximadamente»; `false`, solo con la cifra oficial de Santa Fe |
 | `oficial` | Última cifra oficial del club y su fecha |
 | `turnos` | Horas de conteo del día, de 0 a 23 |
 | `etapa` | Etapa de precios y su último día. Al terminar ese día, el sitio deja de mostrar precios |

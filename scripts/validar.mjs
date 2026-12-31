@@ -15,6 +15,7 @@ export function validar(d) {
   exige(momentoReal(d.actualizado), 'actualizado: usa el formato 2026-12-30T20:43:00-05:00');
   exige(momentoReal(d.mapaRevisado), 'mapaRevisado: usa el formato 2026-12-30T20:43:00-05:00');
   exige(entero(d.abonados), 'abonados: debe ser un entero, sin puntos');
+  exige(typeof d.aproximado === 'boolean', 'aproximado: usa true o false');
   exige(entero(d.meta) && d.meta > 0, 'meta: debe ser un entero mayor que cero');
   exige(entero(d.oficial?.abonados), 'oficial.abonados: debe ser un entero');
   exige(fechaReal(d.oficial?.fecha), 'oficial.fecha: usa el formato 2026-12-30');
