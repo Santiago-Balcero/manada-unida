@@ -1,0 +1,25 @@
+{
+  "actualizado": "2026-12-30T20:43:00-05:00",
+  "abonados": 7623,
+  "meta": 25000,
+  "oficial": { "abonados": 7441, "fecha": "2026-12-30" },
+  "turnos": [8, 11, 14, 17, 20, 23],
+  "etapa": { "nombre": "Etapa I", "ultimoDia": "2026-12-31" },
+  "enlace": "https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572",
+  "mapaRevisado": "2026-12-30T20:43:00-05:00",
+  "localidades": [
+    {"id": "occ-general-norte", "tribuna": "occidental", "nombre": "Occidental General Norte", "precio": 929000, "libres": 2787, "lleno": 10},
+    {"id": "occ-general-sur", "tribuna": "occidental", "nombre": "Occidental General Sur", "precio": 929000, "libres": 1799, "lleno": 46},
+    {"id": "occ-platea-alta", "tribuna": "occidental", "nombre": "Occidental Platea Alta", "precio": 1362000, "libres": 48, "lleno": 94},
+    {"id": "occ-platea-baja", "tribuna": "occidental", "nombre": "Occidental Platea Baja", "precio": 1362000, "libres": 194, "lleno": 84},
+    {"id": "occ-pref-norte", "tribuna": "occidental", "nombre": "Occidental Preferencial Norte", "precio": 1362000, "libres": 42, "lleno": 93},
+    {"id": "occ-pref-sur", "tribuna": "occidental", "nombre": "Occidental Preferencial Sur", "precio": 1362000, "libres": 0, "lleno": 100},
+    {"id": "ori-general-norte", "tribuna": "oriental", "nombre": "Oriental General Norte", "precio": 586000, "libres": 5787, "lleno": 14},
+    {"id": "ori-general-sur", "tribuna": "oriental", "nombre": "Oriental General Sur", "precio": 586000, "libres": 2401, "lleno": 63},
+    {"id": "ori-pref-central", "tribuna": "oriental", "nombre": "Oriental Preferencial Central", "precio": 775000, "libres": 0, "lleno": 100},
+    {"id": "ori-pref-norte", "tribuna": "oriental", "nombre": "Oriental Preferencial Norte", "precio": 775000, "libres": 1401, "lleno": 18},
+    {"id": "ori-pref-sur", "tribuna": "oriental", "nombre": "Oriental Preferencial Sur", "precio": 775000, "libres": 1211, "lleno": 37},
+    {"id": "ori-platea", "tribuna": "oriental", "nombre": "Oriental Platea", "precio": 775000, "libres": 906, "lleno": 39},
+    {"id": "sur-alta", "tribuna": "sur", "nombre": "Sur Alta", "precio": 550000, "libres": 1122, "lleno": 69}
+  ]
+}
